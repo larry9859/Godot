@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://doisk88lct64e"]
+
+[ext_resource type="Script" uid="uid://cqc2sroyuqtyq" path="res://script/main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://7klyfkdhnvwv" path="res://bullet.tscn" id="2_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://btfcrjc86mrfd" path="res://player_2.tscn" id="3_lquwl"]
+
+[node name="Main" type="Node2D" unique_id=1478162084]
+script = ExtResource("1_h2yge")
+
+[node name="Bullet" parent="." unique_id=1866040828 instance=ExtResource("2_1bvp3")]
+
+[node name="Player" parent="." unique_id=1362631906 instance=ExtResource("3_lquwl")]
+
+[node name="Timer" type="Timer" parent="." unique_id=373833085]
+autostart = true
+
+[node name="Label" type="Label" parent="." unique_id=236451158]
+offset_left = 552.0
+offset_top = 316.0
+offset_right = 564.0
+offset_bottom = 339.0
+text = "0"
+vertical_alignment = 1
